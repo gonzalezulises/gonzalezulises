@@ -35,6 +35,28 @@ I build AI products, analytics systems and learning platforms, and I teach execu
 <p><code>TypeScript</code> <code>Next.js</code> · <a href="https://gonzalezulises.github.io/ml-simulator/">Live demo</a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://gonzalezulises.github.io/simulador-decisiones/"><img src="assets/simulador-decisiones.png" alt="Quarter results in the decision simulator, with fictional companies" width="100%"></a>
+<h3><a href="https://github.com/gonzalezulises/simulador-decisiones">simulador-decisiones</a></h3>
+<p>Business game for practicing data-driven decisions: set price, investment and forecast for eight quarters against three automated rivals. Multinomial-logit market, no dependencies.</p>
+<p><code>JavaScript</code> · <a href="https://gonzalezulises.github.io/simulador-decisiones/">Play</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/gonzalezulises/herramientas-ia">herramientas-ia</a></h3>
+<p>Six skills for Claude Code and other agents, plus two command-line checkers:</p>
+<ul>
+<li>Safe loads into production databases</li>
+<li>Vercel and Supabase deployments, with migrations before code</li>
+<li>Supabase row-level security fixes</li>
+<li>Security patches across many repositories</li>
+<li>Low-cost infrastructure choices</li>
+<li>Shareable demos on Vercel</li>
+<li>Interface and slide-deck checks</li>
+</ul>
+<p><code>Python</code> <code>Node.js</code> <code>Playwright</code></p>
+</td>
+</tr>
 </table>
 
 **Developer tools**
@@ -56,7 +78,7 @@ Built for clients or for my own practice, so the code is not public.
 - **Architectural-plan review:** two models vote independently on each check, with traceable arbitration and a parametric catalog of regulations. `React` `Supabase` `Deno` `OpenAI` `Gemini`
 - **360-degree interviews:** campaign design, anonymized aggregation with k-anonymity, and AI synthesis that can only cite computed evidence. `Next.js` `Prisma` `Zod` `Vitest`
 - **CEO dashboard:** forecasts, statistical targets, alerts and a scenario simulator for a regional distributor. `TypeScript` `Python`
-- **Corporate war-game:** multinomial-logit engine that simulates business decisions with competition and learning effects. `TypeScript` `Playwright`
+- **Corporate war-game:** multinomial-logit engine that simulates business decisions with competition and learning effects. A [small public version](https://gonzalezulises.github.io/simulador-decisiones/) is available. `TypeScript` `Playwright`
 - **Data-science RAG:** a 100-book library, a knowledge graph and multi-agent workflows on local hardware. `Python` `Milvus` `vLLM` `DGX Spark`
 
 ## Tech stack
